@@ -1,0 +1,11 @@
+{
+  "playbook_id": "IR-BEC-01",
+  "title": "Phishing & Business Email Compromise Response",
+  "steps": [
+    {"phase": "Detection", "action": "Preserve raw EML headers, sign-in IP logs, and mailbox audit trail", "owner": "SOC / IT Security"},
+    {"phase": "Containment", "action": "Disable compromised accounts, revoke active OAuth/session tokens, isolate endpoints", "owner": "Identity / Cloud Admin"},
+    {"phase": "Eradication", "action": "Audit and remove unauthorized inbox forwarding rules and malicious attachments", "owner": "Messaging Security"},
+    {"phase": "Recovery", "action": "Force credential rotation, enforce phishing-resistant MFA, re-enable verified accounts", "owner": "Identity / Cloud Admin"},
+    {"phase": "Lessons Learned", "action": "Assess NDPA 72-hour notification threshold with DPO and update ATP filter rules", "owner": "CISO / DPO"}
+  ]
+}
